@@ -4,6 +4,12 @@ Resolve flagd rules locally in Rust. Compile a JSON flag set once, then use the
 same immutable snapshot for any number of synchronous lookups. The application
 provides the JSON bytes and decides when to replace the snapshot.
 
+> **Disclaimer:** This project is almost entirely vibe-coded (AI-generated). It
+> aims to be a more idiomatic, "Rusty" alternative to the local evaluation engine
+> in OpenFeature's [`open-feature-flagd`](https://github.com/open-feature/rust-sdk-contrib/tree/main/crates/flagd)
+> provider—not a drop-in replacement for the full provider. Treat "better" as the
+> goal, not a guarantee; review and validate it for your use case.
+
 ## Quick start
 
 Add the crate as a path dependency with Rust 1.98 or newer:
