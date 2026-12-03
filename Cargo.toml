@@ -6,6 +6,8 @@ rust-version = "1.98"
 license = "Apache-2.0"
 readme = "README.md"
 description = "Synchronous local evaluation of flagd feature flags"
+repository = "https://github.com/mkeedlinger/flagd-eval-rs"
+documentation = "https://docs.rs/flagd-eval"
 
 [dependencies]
 ciborium = "0.2"
