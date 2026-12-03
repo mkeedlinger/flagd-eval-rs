@@ -1,0 +1,27 @@
+{
+  "flags": {
+    "explicit": {
+      "state": "ENABLED",
+      "variants": { "off": false, "on": true },
+      "defaultVariant": "off",
+      "targeting": {
+        "fractional": [
+          { "var": "seed" },
+          ["off", 91],
+          [{ "resolve": ["on", "ROLLOUT", [["group", "early"]]] }, 9]
+        ]
+      }
+    },
+    "implicit": {
+      "state": "ENABLED",
+      "variants": { "off": false, "on": true },
+      "defaultVariant": "off",
+      "targeting": {
+        "fractional": [
+          ["off", 91],
+          [{ "resolve": ["on", "ROLLOUT", [["group", "early"]]] }, 9]
+        ]
+      }
+    }
+  }
+}
